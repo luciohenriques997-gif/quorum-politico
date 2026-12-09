@@ -1,0 +1,60 @@
+{
+  "id": "PS_2022",
+  "partido": "PS",
+  "eleicao": "Legislativas 2022",
+  "legislatura": "XV",
+  "titulo": "Juntos seguimos e conseguimos",
+  "ficheiro": "Programa-Eleitoral-PS2022_v5_6Jan_pagsoltas-1.pdf",
+  "resumo": "Programa de continuidade após a pandemia, com a mesma estrutura do de 2019 (boa governação e quatro desafios estratégicos: clima, demografia, desigualdades e sociedade digital), agora apoiado nos fundos do PRR. Fixa metas numéricas: crescer acima da média europeia, dívida abaixo de 110% do PIB até 2026, salário mínimo de pelo menos 900 euros em 2026, reduzir a pobreza para 10% até 2030 e construir ou modernizar 100 centros de saúde e vários hospitais novos.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Erradicar as principais carências habitacionais até 2024 (50 anos do 25 de Abril), acelerando o 1.º Direito", "pagina": 72},
+      {"medida": "Aprovar o Programa Nacional de Habitação e apoiar as autarquias na sua execução", "pagina": 71},
+      {"medida": "Parque público de arrendamento a custos acessíveis e incentivos ao arrendamento privado abaixo do mercado", "pagina": 72},
+      {"medida": "Criar uma Bolsa Nacional de Alojamento Urgente", "pagina": 72},
+      {"medida": "Seguro ou garantia contra defeitos de construção em caso de insolvência do construtor", "pagina": 73},
+      {"medida": "Programa \"Da Habitação ao Habitat\" para os bairros de arrendamento público", "pagina": 74}
+    ],
+    "Economia": [
+      {"medida": "Crescer, em média, mais 0,5 pontos percentuais por ano do que a UE e baixar a dívida pública para menos de 110% do PIB até 2026", "pagina": 6},
+      {"medida": "Salário mínimo de pelo menos 900 euros em 2026, num acordo de médio prazo sobre salários", "pagina": 84},
+      {"medida": "Rever os escalões do IRS para aliviar a classe média e alargar o IRS Jovem", "pagina": 85},
+      {"medida": "Acabar definitivamente com o Pagamento Especial por Conta e premiar em IRC as empresas que reinvestem", "pagina": 10},
+      {"medida": "Regime fiscal favorável para startups e stock options dos trabalhadores", "pagina": 84}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Garantir o aumento extraordinário das pensões previsto no Orçamento de 2022", "pagina": 86},
+      {"medida": "Repor o Complemento Solidário para Idosos acima do limiar de pobreza", "pagina": 86},
+      {"medida": "Diversificar o financiamento da Segurança Social e estimular os certificados de reforma", "pagina": 76},
+      {"medida": "Criar um mecanismo de reforma a tempo parcial", "pagina": 76},
+      {"medida": "Requalificar lares e completar a rede de Cuidados Continuados Integrados", "pagina": 76}
+    ],
+    "Segurança": [
+      {"medida": "Reforçar o quadro de inspetores da Polícia Judiciária, sobretudo no crime económico-financeiro e na corrupção", "pagina": 30},
+      {"medida": "Resposta profissional permanente na proteção civil, com GNR, Forças Armadas e bombeiros", "pagina": 41},
+      {"medida": "Meios aéreos próprios do Estado para combate a incêndios rurais", "pagina": 41},
+      {"medida": "Policiamento de proximidade em bairros de grande diversidade e observatório do racismo e da xenofobia", "pagina": 83}
+    ],
+    "Imigração": [
+      {"medida": "Imigração regulada: acordos bilaterais e entrada mais simples de trabalhadores recrutados por empresas", "pagina": 74},
+      {"medida": "Visto temporário para procura de emprego e aplicação do acordo de mobilidade da CPLP", "pagina": 74},
+      {"medida": "Separar as funções policiais das administrativas (fim das competências documentais do SEF) e balcão único para vistos", "pagina": 75},
+      {"medida": "Integração com os municípios, ensino de português, reagrupamento familiar e voto dos imigrantes nas autárquicas", "pagina": 75},
+      {"medida": "Programa Regressar para incentivar o regresso de emigrantes", "pagina": 75}
+    ],
+    "Educação": [
+      {"medida": "Creche gratuita progressivamente até 2024 e universalização do pré-escolar", "pagina": 67},
+      {"medida": "Novo regime de recrutamento de professores com mais estabilidade e vinculação direta às escolas", "pagina": 25},
+      {"medida": "Estágios remunerados na formação de professores e incentivos para zonas com falta de docentes", "pagina": 25},
+      {"medida": "Transição digital nas escolas (PRR) e Centros Tecnológicos Especializados no ensino profissional", "pagina": 90},
+      {"medida": "Renovar o programa TEIP para escolas em contextos vulneráveis", "pagina": 89}
+    ],
+    "Saúde": [
+      {"medida": "Construir ou modernizar 100 unidades de cuidados primários e novos hospitais (Alentejo, Lisboa Oriental, Seixal, Sintra, Algarve)", "pagina": 6},
+      {"medida": "Regime de dedicação plena no SNS, começando pelos médicos em base voluntária", "pagina": 22},
+      {"medida": "Substituir o recurso a empresas de trabalho temporário por carreiras e equipas estáveis", "pagina": 22},
+      {"medida": "30 novas unidades de saúde móveis no interior e saúde mental, oral e visual nos centros de saúde", "pagina": 20},
+      {"medida": "Criar a Direção Executiva do SNS; telesaúde e agendamento online de consultas", "pagina": 23}
+    ]
+  }
+}

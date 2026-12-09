@@ -1,0 +1,62 @@
+{
+  "id": "PS_2019",
+  "partido": "PS",
+  "eleicao": "Legislativas 2019",
+  "legislatura": "XIV",
+  "titulo": "Fazer ainda mais e melhor",
+  "ficheiro": "2019.Programa-Eleitoral-PS-2019.-Fazer-ainda-mais-e-melhor.pdf",
+  "resumo": "Programa de continuidade de um partido no Governo. Apresenta os resultados da legislatura 2015-2019 (\"Prometemos, cumprimos\": fim da austeridade, mais emprego, défice mais baixo da democracia) e propõe um novo ciclo de consolidação com \"contas certas\". Organiza-se em quatro desafios estratégicos — alterações climáticas, demografia, desigualdades e sociedade digital — e em regras de boa governação: contas certas, qualidade da democracia, serviços públicos e funções de soberania.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Erradicar todas as carências habitacionais até ao 50.º aniversário do 25 de Abril (2024), reforçando o programa 1.º Direito", "pagina": 137},
+      {"medida": "Criar um parque habitacional público de habitação a custos acessíveis para famílias de rendimentos intermédios", "pagina": 140},
+      {"medida": "Incentivar o arrendamento privado a custos acessíveis (Programa de Arrendamento Acessível, IVA reduzido na habitação a custos controlados, cooperativas)", "pagina": 140},
+      {"medida": "Reforçar o Porta 65 Jovem e torná-lo acumulável com o Arrendamento Acessível", "pagina": 140},
+      {"medida": "Criar uma Bolsa Nacional de Alojamento Urgente com a Segurança Social", "pagina": 139},
+      {"medida": "Elaborar o Programa Nacional de Habitação previsto na Lei de Bases da Habitação", "pagina": 138}
+    ],
+    "Economia": [
+      {"medida": "Manter a política de \"contas certas\": défice controlado e redução da dívida pública", "pagina": 6},
+      {"medida": "Aliviar o IRS da classe média, reforçando a progressividade do imposto", "pagina": 10},
+      {"medida": "Alargar o regime de IRC que beneficia as PME que reinvestem os lucros", "pagina": 10},
+      {"medida": "Simplificar o sistema fiscal, rever os benefícios fiscais e combater a fraude e o planeamento fiscal agressivo", "pagina": 9},
+      {"medida": "Acordo de médio prazo em concertação social sobre salários, com atualização real e faseada do salário mínimo", "pagina": 168}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Diversificar as fontes de financiamento da Segurança Social, alargando a consignação de receitas fiscais", "pagina": 152},
+      {"medida": "Estimular os certificados de reforma e outras poupanças semelhantes", "pagina": 152},
+      {"medida": "Criar um mecanismo de reforma a tempo parcial", "pagina": 153},
+      {"medida": "Combater a fuga e evasão contributiva", "pagina": 152},
+      {"medida": "Plano de ação para o envelhecimento e estratégia nacional de combate à solidão", "pagina": 153}
+    ],
+    "Segurança": [
+      {"medida": "Plano plurianual de admissões nas forças de segurança (2020-2023)", "pagina": 61},
+      {"medida": "Partilha de meios entre GNR e PSP para libertar polícias para a atividade operacional", "pagina": 61},
+      {"medida": "Nova geração de Contratos Locais de Segurança e reforço do policiamento de proximidade", "pagina": 62},
+      {"medida": "Estratégia integrada de combate ao terrorismo e à radicalização; reforço do Centro Nacional de Cibersegurança", "pagina": 62},
+      {"medida": "Atualizar as regras de videovigilância e uso de drones pelas forças de segurança", "pagina": 62}
+    ],
+    "Imigração": [
+      {"medida": "Acordos bilaterais de migração regulada e entrada mais simples de trabalhadores recrutados por empresas", "pagina": 144},
+      {"medida": "Acabar com o regime de contingentes e criar um visto temporário para procura de emprego", "pagina": 144},
+      {"medida": "Zona de mobilidade e livre fixação de residência na CPLP", "pagina": 144},
+      {"medida": "Separar no SEF as funções policiais das funções administrativas de documentação de imigrantes", "pagina": 146},
+      {"medida": "Rever os vistos gold, orientando-os para o interior e para a criação de emprego", "pagina": 145},
+      {"medida": "Programas de integração: ensino de português, reagrupamento familiar, integração de crianças nas escolas", "pagina": 147}
+    ],
+    "Educação": [
+      {"medida": "Plano de não retenção (\"não chumbar\") no ensino básico, com apoio intensivo aos alunos com dificuldades", "pagina": 176},
+      {"medida": "Alargar a rede pública de pré-escolar e deteção precoce de dificuldades de linguagem", "pagina": 175},
+      {"medida": "Estratégia integrada para a aprendizagem da matemática", "pagina": 176},
+      {"medida": "Mais apoios sociais no ensino superior (bolsas, residências, Erasmus)", "pagina": 177},
+      {"medida": "Mais 12 000 camas em residências de estudantes até ao fim da legislatura", "pagina": 178}
+    ],
+    "Saúde": [
+      {"medida": "Equipa de saúde familiar para todos e generalização das Unidades de Saúde Familiar", "pagina": 25},
+      {"medida": "Eliminar faseadamente as taxas moderadoras nos cuidados primários e nas prestações referenciadas pelo SNS", "pagina": 26},
+      {"medida": "Alargar a medicina dentária no SNS e criar um vale para óculos para crianças e jovens", "pagina": 26},
+      {"medida": "Nenhuma nova PPP de gestão clínica em hospitais onde ela não exista", "pagina": 25},
+      {"medida": "Reduzir tempos de espera: mais consultas (incluindo aos sábados), hora marcada e dedicação plena dos profissionais", "pagina": 27}
+    ]
+  }
+}

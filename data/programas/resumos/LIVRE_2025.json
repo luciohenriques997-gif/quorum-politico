@@ -1,0 +1,62 @@
+{
+  "id": "LIVRE_2025",
+  "partido": "L",
+  "eleicao": "Legislativas 2025",
+  "legislatura": "XVII",
+  "titulo": "Programa do LIVRE — Legislativas 2025",
+  "ficheiro": "ProgramaV1.pdf",
+  "resumo": "Programa ecologista e de esquerda que propõe um novo modelo de desenvolvimento \"ecológico, cooperativo e solidário\" através de um Novo Pacto Verde. As prioridades são salários dignos (salário mínimo de 1.250 euros em 2029), combate à precariedade e mais tempo livre (semana de 4 dias), e um Estado Social alargado: Serviço Nacional de Habitação, SNS universal e gratuito como prestador principal e escola pública gratuita. Financia estas medidas com mais impostos sobre a riqueza, incluindo um imposto sobre grandes heranças para criar uma \"herança social\" para os jovens.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Criar um Serviço Nacional de Habitação, à semelhança do SNS", "pagina": 100},
+      {"medida": "Chegar a 10% de habitação pública até 2040, financiando também as 33 mil candidaturas do 1.º Direito além das 26 mil do PRR", "pagina": 100},
+      {"medida": "Promover habitação cooperativa em direito de superfície ou inquilinato cooperativo", "pagina": 101},
+      {"medida": "Acabar com os vistos gold e com os regimes fiscais de residentes não habituais e nómadas digitais", "pagina": 104},
+      {"medida": "Agravar em 100% os impostos sobre compras de casas por não residentes na UE em municípios com crise habitacional", "pagina": 104},
+      {"medida": "Limitar o alojamento local em zonas de pressão turística (máximo de um por proprietário)", "pagina": 104}
+    ],
+    "Economia": [
+      {"medida": "Salário mínimo de 1.250 euros em 2029", "pagina": 28},
+      {"medida": "Alargar a semana de 4 dias de trabalho", "pagina": 13},
+      {"medida": "IRS mais progressivo, revendo o IRS Jovem e alargando o primeiro escalão", "pagina": 28},
+      {"medida": "Imposto sobre grandes heranças e doações para financiar uma \"herança social\" entregue aos jovens na maioridade", "pagina": 6},
+      {"medida": "Mais impostos sobre a banca, os imóveis que não são habitação permanente e os rendimentos de capital (englobamento no IRS)", "pagina": 6},
+      {"medida": "Novo Pacto Verde: plano de investimento de longo prazo para uma economia descarbonizada", "pagina": 6}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Fazer convergir as pensões mais baixas com o salário mínimo até ao fim da legislatura, unificando-as num único apoio", "pagina": 35},
+      {"medida": "Rever o fator de sustentabilidade e garantir reforma sem penalização a quem tem 45 anos de descontos", "pagina": 35},
+      {"medida": "Planear a redução gradual da idade da reforma", "pagina": 30},
+      {"medida": "Subir anualmente o Indexante de Apoios Sociais acima da inflação", "pagina": 35},
+      {"medida": "Aumentar as pensões mínimas e não contributivas para reduzir a desigualdade de género nas pensões", "pagina": 16}
+    ],
+    "Segurança": [
+      {"medida": "Rever salários, carreiras e condições de trabalho das forças de segurança", "pagina": 169},
+      {"medida": "Igualar o suplemento de risco da PSP e GNR ao suplemento de missão da Polícia Judiciária", "pagina": 170},
+      {"medida": "Policiamento e patrulhamento de proximidade, investimento em esquadras e casas de função para agentes deslocados", "pagina": 170},
+      {"medida": "Formação em direitos humanos e responsabilização disciplinar por discriminação e abuso de autoridade", "pagina": 165},
+      {"medida": "Prioridade ao combate à violência doméstica, com justiça mais rápida e violação como crime público", "pagina": 17}
+    ],
+    "Imigração": [
+      {"medida": "Nacionalidade portuguesa imediata para quem nasce em Portugal", "pagina": 26},
+      {"medida": "Vias de imigração regulares, seguras e acessíveis e reagrupamento familiar sem interrupções", "pagina": 198},
+      {"medida": "Direito de voto dos imigrantes e refugiados residentes", "pagina": 173},
+      {"medida": "Acabar com a \"venda de cidadania\": fim dos vistos gold e green", "pagina": 26},
+      {"medida": "Combater o tráfico e a exploração de pessoas centrado nas vítimas; mediadores interculturais no SNS", "pagina": 198}
+    ],
+    "Educação": [
+      {"medida": "Escola pública desde os 4 meses: creches integradas na rede pública e mais vagas gratuitas", "pagina": 68},
+      {"medida": "Gratuitidade efetiva: manuais até ao 12.º ano, computador e internet emprestados, fim das calculadoras gráficas obrigatórias", "pagina": 68},
+      {"medida": "Menos alunos por turma e organização em comunidades de aprendizagem", "pagina": 67},
+      {"medida": "Garantir professores em todas as disciplinas e revalorizar a profissão docente", "pagina": 67},
+      {"medida": "Um psicólogo clínico em todas as escolas públicas", "pagina": 68}
+    ],
+    "Saúde": [
+      {"medida": "SNS universal e gratuito como principal prestador; privados e social apenas onde o SNS não responde", "pagina": 42},
+      {"medida": "Máximo de 1.500 utentes por médico de família, com equipas multidisciplinares nos centros de saúde", "pagina": 48},
+      {"medida": "Saúde oral em todas as Unidades Locais de Saúde e carreira de medicina dentária no SNS", "pagina": 49},
+      {"medida": "Prevenção: Plano Nacional de Saúde 2030, combate à obesidade e programas nas escolas", "pagina": 43},
+      {"medida": "Comissão Nacional para a Prevenção da Violência Obstétrica", "pagina": 44}
+    ]
+  }
+}

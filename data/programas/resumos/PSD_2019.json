@@ -1,0 +1,59 @@
+{
+  "id": "PSD_2019",
+  "partido": "PSD",
+  "eleicao": "Legislativas 2019",
+  "legislatura": "XIV",
+  "titulo": "Primeiro Portugal",
+  "ficheiro": "Programa-Eleitoral-2019.pdf",
+  "resumo": "Programa de oposição centrado no crescimento económico: o PSD argumenta que Portugal perdeu posições na Europa (PIB por habitante) e que só mais investimento, sobretudo privado e estrangeiro, e mais exportações permitem crescer. Propõe \"cinco reformas inadiáveis\" (sistema político, justiça, segurança social e demografia, natalidade, descentralização), menos impostos para empresas e classe média, um sistema de saúde com setores público, privado e social, e mais autonomia para as escolas.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Produzir habitação pública nas zonas de pressão: social, acessível para a classe média e residências universitárias", "pagina": 88},
+      {"medida": "Limitar os vistos gold aos setores produtivos ou a zonas fora das áreas metropolitanas", "pagina": 88},
+      {"medida": "Manter os benefícios fiscais ao arrendamento de longa duração e de quartos a estudantes", "pagina": 88},
+      {"medida": "Reformular e reforçar o Porta 65 Jovem", "pagina": 89},
+      {"medida": "Incentivar as autarquias a isentar de IMT a primeira casa de jovens", "pagina": 89},
+      {"medida": "Quotas de alojamento local por freguesia nos grandes centros urbanos", "pagina": 89}
+    ],
+    "Economia": [
+      {"medida": "Reduzir gradualmente a taxa de IRC até um dos níveis mais competitivos da UE", "pagina": 37},
+      {"medida": "Alargar a taxa reduzida de IRC de 17% aos lucros até 100 mil euros (em vez de 15 mil)", "pagina": 38},
+      {"medida": "Reduzir o IRS da classe média, com foco na poupança, e deduzir à coleta o investimento em PPR", "pagina": 124},
+      {"medida": "Eliminar o Adicional ao IMI e baixar o IVA da eletricidade para uso doméstico", "pagina": 125},
+      {"medida": "Reduzir a burocracia: balcão único de licenciamento e fiscalização à posteriori", "pagina": 37},
+      {"medida": "Triplicar o apoio dos fundos europeus à investigação e desenvolvimento nas empresas", "pagina": 40}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Financiar a Segurança Social também com uma contribuição sobre o valor acrescentado das empresas, e não só sobre salários", "pagina": 28},
+      {"medida": "Complementar a pensão pública com poupança: contas pessoais do trabalhador negociadas em concertação social, isentas de IRS", "pagina": 29},
+      {"medida": "Alargar em 25% a rede de cuidados continuados e paliativos com o setor social", "pagina": 64}
+    ],
+    "Segurança": [
+      {"medida": "Libertar os agentes mais novos de tarefas administrativas para o policiamento de proximidade", "pagina": 112},
+      {"medida": "Estabilizar os quadros, estatutos e regulamentos da GNR e da PSP", "pagina": 112},
+      {"medida": "Construir um Sistema Integrado de Proteção Civil e profissionalizar a primeira intervenção nos incêndios", "pagina": 113},
+      {"medida": "Estratégia Nacional de Segurança Rodoviária 2020-2030", "pagina": 113}
+    ],
+    "Imigração": [
+      {"medida": "Políticas de imigração estáveis que respondam à futura falta de trabalhadores", "pagina": 9},
+      {"medida": "Reforçar os programas locais de integração de imigrantes, com mais recursos para os municípios", "pagina": 107},
+      {"medida": "Acordos de cooperação com os países de origem, em especial os de língua portuguesa", "pagina": 107},
+      {"medida": "Reforçar o ensino de português e apoiar o empreendedorismo de imigrantes", "pagina": 107},
+      {"medida": "Combater a discriminação racial e fazer campanhas sobre os benefícios da imigração", "pagina": 107}
+    ],
+    "Educação": [
+      {"medida": "Reabrir o debate sobre uma nova Lei de Bases da Educação, procurando consenso parlamentar", "pagina": 74},
+      {"medida": "Mais autonomia para as escolas: organização das turmas, horários e recondução de professores", "pagina": 75},
+      {"medida": "Ensino profissional com currículo próprio, definido com as empresas", "pagina": 76},
+      {"medida": "Reforçar a avaliação externa das aprendizagens (provas e exames)", "pagina": 76},
+      {"medida": "Dignificar a profissão docente, com mais rigor na entrada e formação ao longo da carreira", "pagina": 77}
+    ],
+    "Saúde": [
+      {"medida": "Passar de um SNS fechado a um Sistema Nacional de Saúde com setores público, privado e social", "pagina": 62},
+      {"medida": "Recorrer a parcerias público-privadas quando as necessidades o aconselhem", "pagina": 63},
+      {"medida": "Vouchers para cirurgias, consultas e exames quando o SNS não cumpre os tempos de espera", "pagina": 63},
+      {"medida": "Médico de família para todos, contratando também médicos do setor privado", "pagina": 63},
+      {"medida": "Prevenção: tributar mais produtos nocivos à saúde (açúcar, sal) e rastreios nas escolas", "pagina": 61}
+    ]
+  }
+}

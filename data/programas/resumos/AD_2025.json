@@ -1,0 +1,61 @@
+{
+  "id": "AD_2025",
+  "partido": "AD (PSD/CDS-PP)",
+  "eleicao": "Legislativas 2025",
+  "legislatura": "XVII",
+  "titulo": "Mais que promessas: resultados",
+  "ficheiro": "Programa Eleitoral AD Legislativas 2025.pdf",
+  "resumo": "Programa de um Governo em funções (2024-2025), dividido em três partes: balanço do primeiro ano (\"Cumprimos\"), programa social e programa económico. Promete continuidade com 20 medidas emblemáticas: menos 2.000 milhões de euros de IRS, salário mínimo de 1.100 euros e médio de 2.000 euros em 2029, nenhum pensionista abaixo de 870 euros, IRC até 17% (15% para PME), 59 mil casas públicas, mais polícias nas ruas, imigração \"regulada e humanista\" com uma unidade de fronteiras na PSP, e 2% do PIB em defesa.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Executar 59 mil casas públicas a preços acessíveis e financiar mais projetos municipais", "pagina": 18},
+      {"medida": "Zonas prioritárias de expansão urbana no modelo Parque Expo (ex.: Parque Cidades do Tejo), com isenção de taxas urbanísticas", "pagina": 130},
+      {"medida": "Menos limites à construção, incluindo em altura, e possibilidade de alargar os perímetros urbanos", "pagina": 130},
+      {"medida": "IVA de 6% na construção e reabilitação (com limite no valor final das casas) e PPP para habitação acessível e residências de estudantes", "pagina": 131},
+      {"medida": "Manter o IRS Jovem, a isenção de IMT e Imposto do Selo e a garantia pública na compra da primeira casa por jovens", "pagina": 17},
+      {"medida": "Financiamento para reabilitar casas devolutas para arrendamento acessível", "pagina": 131}
+    ],
+    "Economia": [
+      {"medida": "Reduzir o IRS em 2.000 milhões de euros (500 milhões já em 2025), sobretudo na classe média", "pagina": 17},
+      {"medida": "Baixar o IRC gradualmente até 17% (15% para as PME)", "pagina": 19},
+      {"medida": "Salário mínimo de 1.100 euros e salário médio de 2.000 euros em 2029", "pagina": 134},
+      {"medida": "Manter excedentes orçamentais ligeiros e reduzir a dívida pública", "pagina": 17},
+      {"medida": "Cortar burocracia: Estado a pagar em 30 dias, licenciamentos mais rápidos e identificadores únicos da empresa e do imóvel", "pagina": 19}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Complemento Solidário para Idosos de 870 euros em 2029: nenhum pensionista com rendimento abaixo desse valor", "pagina": 145},
+      {"medida": "Continuar a valorizar as pensões e isentar totalmente os beneficiários do CSI na compra de medicamentos", "pagina": 17},
+      {"medida": "Subir a consignação do IRS às instituições do setor social para 1,5%", "pagina": 145},
+      {"medida": "Suplemento Remunerativo Solidário: acumular salário com apoios sociais, para que trabalhar compense", "pagina": 134},
+      {"medida": "Programa de Envelhecimento Ativo", "pagina": 17}
+    ],
+    "Segurança": [
+      {"medida": "Mais polícias nas ruas e videovigilância nas zonas sensíveis", "pagina": 18},
+      {"medida": "Julgamentos rápidos para crimes violentos ou graves, sobretudo com detenção em flagrante delito", "pagina": 18},
+      {"medida": "Combate prioritário às \"4 chagas sociais\": violência doméstica, drogas, sinistralidade rodoviária e sem-abrigo", "pagina": 19},
+      {"medida": "Investir pelo menos 2% do PIB em defesa, antecipando a meta de 2029", "pagina": 19}
+    ],
+    "Imigração": [
+      {"medida": "Criar a Unidade Nacional de Estrangeiros e Fronteiras (UNEF) na PSP para controlo de fronteiras e afastamento de ilegais", "pagina": 140},
+      {"medida": "Imigração regulada com visto consular prévio e fluxos de entrada ajustados à capacidade de integração", "pagina": 140},
+      {"medida": "Regime rápido de afastamento de estrangeiros ilegais e novos centros de instalação temporária", "pagina": 141},
+      {"medida": "Rever os requisitos para obter a nacionalidade portuguesa", "pagina": 18},
+      {"medida": "Rever os atestados de residência das juntas de freguesia, com limites por imóvel", "pagina": 141},
+      {"medida": "Reforçar os serviços públicos e os centros de acolhimento para a integração dos imigrantes", "pagina": 141}
+    ],
+    "Educação": [
+      {"medida": "Proibir telemóveis nas escolas até ao 6.º ano e regular as redes sociais até aos 12 anos", "pagina": 18},
+      {"medida": "Contratualizar até 12 mil vagas no pré-escolar onde faltam lugares", "pagina": 18},
+      {"medida": "Apoio ao estudo gratuito para alunos carenciados ou em risco", "pagina": 18},
+      {"medida": "Atrair professores para as regiões com alunos sem aulas, eliminando essas situações até 2029", "pagina": 73},
+      {"medida": "Provas ModA no 4.º e 6.º anos e integração efetiva dos alunos estrangeiros", "pagina": 73}
+    ],
+    "Saúde": [
+      {"medida": "Médico de família para todos e criação do Gestor do Doente Crónico", "pagina": 17},
+      {"medida": "Apostar em PPP, USF modelo B e C e convenções para aumentar o acesso", "pagina": 17},
+      {"medida": "Plano de saúde oral para os mais carenciados e cuidados de nutrição e reabilitação", "pagina": 18},
+      {"medida": "Concluir o Plano de Emergência e Transformação da Saúde e o Plano de Motivação dos Profissionais", "pagina": 119},
+      {"medida": "Cumprir os tempos máximos de resposta para doentes oncológicos até ao fim da legislatura", "pagina": 119}
+    ]
+  }
+}

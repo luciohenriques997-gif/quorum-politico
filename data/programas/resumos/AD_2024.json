@@ -1,0 +1,62 @@
+{
+  "id": "AD_2024",
+  "partido": "AD (PSD/CDS-PP)",
+  "eleicao": "Legislativas 2024",
+  "legislatura": "XVI",
+  "titulo": "O Caminho — Políticas de Futuro",
+  "ficheiro": "Programa Eleitoral AD Legislativas 2024 VF_0.pdf",
+  "resumo": "Programa da coligação PSD/CDS-PP (Aliança Democrática) em duas partes: um programa social e de governação, organizado por áreas com diagnóstico, metas e medidas, e um programa económico de 40 reformas para pôr Portugal \"no pelotão da frente\". As ideias centrais são baixar impostos — IRC até 15% e IRS Jovem com taxa máxima de 15% —, subir o salário mínimo para 1.000 euros em 2028, aumentar a oferta de casas, lançar um plano de emergência para o SNS e devolver aos professores o tempo de serviço congelado.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Choque de oferta: menos limites à construção (incluindo em altura) e possibilidade de alargar os perímetros urbanos", "pagina": 177},
+      {"medida": "IVA de 6% nas obras de construção e reabilitação e redução ou eliminação das taxas urbanísticas", "pagina": 178},
+      {"medida": "Parcerias público-privadas para construção e reabilitação em larga escala, incluindo residências de estudantes", "pagina": 178},
+      {"medida": "Isenção de IMT e Imposto do Selo na compra da primeira casa por jovens até aos 35 anos", "pagina": 97},
+      {"medida": "Garantia pública para os jovens financiarem a totalidade do preço da primeira casa", "pagina": 172},
+      {"medida": "Substituir limites administrativos às rendas por subsídios aos inquilinos vulneráveis; reformular o Porta 65", "pagina": 179}
+    ],
+    "Economia": [
+      {"medida": "Reduzir o IRC de 21% para 15%, à razão de 2 pontos por ano", "pagina": 97},
+      {"medida": "IRS Jovem com taxa máxima de 15% para jovens até aos 35 anos", "pagina": 122},
+      {"medida": "Baixar as taxas de IRS até ao 8.º escalão e isentar de impostos os prémios de desempenho até um salário", "pagina": 97},
+      {"medida": "Salário mínimo de 1.000 euros em 2028 e salário médio de 1.750 euros em 2030", "pagina": 103},
+      {"medida": "Crescimento próximo de 3,5% em 2028, menos burocracia e o Estado a pagar a horas", "pagina": 103}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Subir o Complemento Solidário para Idosos para 820 euros em 2028, com o objetivo de o igualar ao salário mínimo", "pagina": 54},
+      {"medida": "Dedicar a legislatura a um estudo amplo e independente sobre o futuro da Segurança Social, para decidir na legislatura seguinte", "pagina": 126},
+      {"medida": "Criar o Suplemento Remunerativo Solidário, uma espécie de \"IRS negativo\" para quem trabalha e é pobre", "pagina": 105},
+      {"medida": "Modernizar a gestão da Segurança Social", "pagina": 105}
+    ],
+    "Segurança": [
+      {"medida": "Valorização profissional e salarial das forças e serviços de segurança, com caráter prioritário", "pagina": 85},
+      {"medida": "Agravar as penas dos crimes cometidos contra agentes das forças de segurança", "pagina": 85},
+      {"medida": "Libertar agentes de tarefas administrativas para o policiamento de proximidade", "pagina": 85},
+      {"medida": "Executar o investimento plurianual em equipamentos e instalações, com construção de esquadras em parceria com as autarquias", "pagina": 85},
+      {"medida": "Rever o conceito estratégico de segurança interna após a extinção do SEF", "pagina": 85}
+    ],
+    "Imigração": [
+      {"medida": "\"Portas abertas, mas não escancaradas\": objetivos quantitativos para a imigração, com prioridade às qualificações", "pagina": 58},
+      {"medida": "Combater a imigração ilegal e o tráfico de pessoas, apoiando as forças de segurança", "pagina": 57},
+      {"medida": "Avaliar os efeitos da extinção do SEF e reestruturar a AIMA", "pagina": 58},
+      {"medida": "Atrair imigração qualificada e estudantes estrangeiros, privilegiando a imigração de famílias", "pagina": 58},
+      {"medida": "Ensino de português e da cultura portuguesa aos imigrantes", "pagina": 58},
+      {"medida": "Apoiar o regresso de emigrantes portugueses", "pagina": 58}
+    ],
+    "Educação": [
+      {"medida": "Recuperar integralmente o tempo de serviço congelado dos professores, 20% por ano durante 5 anos", "pagina": 11},
+      {"medida": "Pré-escolar universal a partir dos 3 anos", "pagina": 11},
+      {"medida": "Acesso gratuito universal à creche e ao pré-escolar (400 milhões de euros em 2025)", "pagina": 98},
+      {"medida": "Provas de aferição no 4.º e 6.º anos a partir de 2024-2025, com publicação dos resultados", "pagina": 11},
+      {"medida": "Plano \"Aprender Mais Agora\" de recuperação de aprendizagens, com tutorias", "pagina": 11},
+      {"medida": "Voltar a pôr os alunos acima da média da OCDE no PISA 2028", "pagina": 11}
+    ],
+    "Saúde": [
+      {"medida": "Plano de Emergência do SNS nos primeiros 60 dias de Governo", "pagina": 46},
+      {"medida": "Vale (voucher) para consulta de especialidade no setor social ou privado quando o SNS ultrapassa o tempo máximo de resposta", "pagina": 46},
+      {"medida": "Mais USF modelo B e contratos com médicos de família aposentados ou do privado", "pagina": 46},
+      {"medida": "Cumprir os tempos máximos de resposta para doentes oncológicos até 2027 e alargar os rastreios", "pagina": 45},
+      {"medida": "Parcerias público-sociais para cuidados paliativos e continuados", "pagina": 45}
+    ]
+  }
+}

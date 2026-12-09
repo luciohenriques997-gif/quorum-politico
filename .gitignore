@@ -1,0 +1,5 @@
+data/raw/
+__pycache__/
+scripts/__pycache__/
+*.pyc
+.claude/

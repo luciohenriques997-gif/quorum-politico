@@ -1,0 +1,60 @@
+{
+  "id": "IL_2025",
+  "partido": "IL",
+  "eleicao": "Legislativas 2025",
+  "legislatura": "XVII",
+  "titulo": "Acelerar Portugal",
+  "ficheiro": "IL_Programa_ACelerarPortugal.pdf",
+  "resumo": "Programa liberal com três objetivos até 2030: modernizar o Estado, recuperar a confiança nas instituições e romper com a estagnação económica. Defende um Estado mais pequeno e digital, focado nas funções essenciais, com redução de funcionários públicos por não substituição de aposentações. Propõe IRS com apenas duas taxas (15% e 28%) e isenção até ao salário mínimo, IRC a 15%, liberdade de escolha na saúde (SUA-Saúde) e na escola (vale ensino), Segurança Social com capitalização e uma política de habitação centrada no aumento da oferta e na liberalização do arrendamento.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Baixar o imposto sobre as rendas para 15%, para pôr mais casas no mercado de arrendamento", "pagina": 78},
+      {"medida": "Juntar os mais de 2.000 diplomas num único Código da Construção e facilitar a conversão de solos rústicos em urbanos", "pagina": 85},
+      {"medida": "Pré-licenciamento urbanístico automático em zonas de elevada procura, com plantas-modelo", "pagina": 86},
+      {"medida": "Código Único do Arrendamento, com descongelamento das rendas antigas e mais proteção dos senhorios", "pagina": 88},
+      {"medida": "Pôr no mercado os imóveis do Estado fechados e baixar o IVA da construção e reabilitação", "pagina": 85}
+    ],
+    "Economia": [
+      {"medida": "IRS com apenas duas taxas (15% e 28%) e isenção total até ao salário mínimo", "pagina": 77},
+      {"medida": "Baixar o IRC para 15% (pelo menos 2 pontos por ano) e eliminar a derrama estadual", "pagina": 78},
+      {"medida": "Acabar com as tributações autónomas em IRS e IRC até 2030", "pagina": 79},
+      {"medida": "Reduzir até 5% da despesa primária do Estado em 10 anos através da digitalização e da simplificação", "pagina": 11},
+      {"medida": "Programa de privatizações e redução do setor empresarial do Estado", "pagina": 2}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Segurança Social com três pilares: repartição pública com pensão mínima e teto, capitalização obrigatória e capitalização voluntária", "pagina": 15},
+      {"medida": "Começar já pelo pilar de capitalização voluntária, com contas individuais e incentivos fiscais", "pagina": 16},
+      {"medida": "Contas de poupança e investimento até 20 mil euros por ano isentas de impostos (modelo ISA/401k)", "pagina": 16},
+      {"medida": "Facilitar o trabalho de pessoas em idade de reforma e programas de mentoria sénior", "pagina": 20},
+      {"medida": "Rever e atualizar o financiamento dos cuidados continuados, paliativos, Misericórdias e IPSS", "pagina": 19}
+    ],
+    "Segurança": [
+      {"medida": "Plano de renovação e racionalização das esquadras da PSP e GNR, com mais agentes no terreno", "pagina": 57},
+      {"medida": "Criar uma carreira administrativa civil nas forças de segurança para libertar polícias da burocracia", "pagina": 57},
+      {"medida": "Equipar as forças de segurança com meios coercivos não letais", "pagina": 58},
+      {"medida": "Policiamento de proximidade com foco na prevenção da criminalidade juvenil", "pagina": 57},
+      {"medida": "Reformar o Sistema de Informações da República (SIRP) e a sua fiscalização", "pagina": 58}
+    ],
+    "Imigração": [
+      {"medida": "\"Nem portas fechadas, nem gestão desregrada\": regras claras e fim de regimes excecionais de regularização", "pagina": 46},
+      {"medida": "Reformar a AIMA: digitalização total, portal único multilingue e prazos definidos", "pagina": 46},
+      {"medida": "Unidade única para controlo de fronteiras e fiscalização da permanência de estrangeiros", "pagina": 58},
+      {"medida": "Rever a Lei da Nacionalidade: língua, conhecimento das instituições e suspensão da naturalização de arguidos por crimes graves", "pagina": 47},
+      {"medida": "Cuidados de saúde não urgentes a estrangeiros não residentes pagos por seguro, acordo ou pelo próprio", "pagina": 22}
+    ],
+    "Educação": [
+      {"medida": "\"Vale ensino\": financiar diretamente o aluno, com liberdade de escolha entre escolas públicas, privadas e cooperativas", "pagina": 33},
+      {"medida": "Nova Lei de Bases do Sistema Educativo com mais autonomia das escolas e liberdade pedagógica", "pagina": 31},
+      {"medida": "Liberdade de escolha na creche e universalização do acesso", "pagina": 33},
+      {"medida": "Programação, inteligência artificial e literacia financeira como base do currículo", "pagina": 31},
+      {"medida": "Novo Estatuto do Aluno, com equilíbrio entre direitos e deveres", "pagina": 32}
+    ],
+    "Saúde": [
+      {"medida": "Sistema Universal de Acesso à Saúde (SUA-Saúde): o utente escolhe entre prestadores públicos, privados e sociais, com o Estado como regulador", "pagina": 21},
+      {"medida": "Médicos de família através de USF modelo C e pagamento por produtividade e resultados", "pagina": 23},
+      {"medida": "Medidas calendarizadas para reduzir as listas de espera hospitalares", "pagina": 23},
+      {"medida": "Nova Entidade Reguladora da Saúde", "pagina": 22},
+      {"medida": "Integrar os sistemas do SNS, AIMA e Finanças para cobrar os cuidados a não residentes", "pagina": 22}
+    ]
+  }
+}

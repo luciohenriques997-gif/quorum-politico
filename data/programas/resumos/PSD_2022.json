@@ -1,0 +1,60 @@
+{
+  "id": "PSD_2022",
+  "partido": "PSD",
+  "eleicao": "Legislativas 2022",
+  "legislatura": "XV",
+  "titulo": "Novos horizontes para Portugal",
+  "ficheiro": "Programa Eleitoral 2022.pdf",
+  "resumo": "Atualização do programa de 2019 depois da pandemia. O diagnóstico é de um país estagnado (crescimento médio de 0,5% ao ano desde 2001, salários baixos, Estado \"omnipresente mas ineficiente\", SNS em colapso). A resposta central é baixar impostos — IRC de 21% para 17% e menos 800 milhões de euros de IRS —, reduzir a burocracia e reforçar a natalidade (creche universal tendencialmente gratuita, licenças parentais mais longas), com reformas na saúde, na Segurança Social e na justiça.",
+  "temas": {
+    "Habitação": [
+      {"medida": "Reformular e reforçar o Porta 65 Jovem", "pagina": 132},
+      {"medida": "Incentivar as autarquias a isentar de IMT a primeira casa de jovens", "pagina": 132},
+      {"medida": "Habitação pública que se pague a si própria, combinando rendas sociais, rendas acessíveis e residências de estudantes em imóveis públicos devolutos", "pagina": 132},
+      {"medida": "Rede de habitações municipais para \"envelhecer onde sempre se viveu\"", "pagina": 132},
+      {"medida": "Duplicar o número de alunos em residências estudantis até 2026", "pagina": 5}
+    ],
+    "Economia": [
+      {"medida": "Reduzir o IRC de 21% para 17% (2 pontos em 2023 e 2 em 2024) e alargar a taxa reduzida das PME", "pagina": 3},
+      {"medida": "Reduzir o IRS em 800 milhões de euros (2025-2026), sobretudo nos escalões até 60 mil euros, e baixar a tributação da poupança", "pagina": 3},
+      {"medida": "Baixar temporariamente o IVA da restauração", "pagina": 3},
+      {"medida": "Reduzir custos de contexto e burocracia; conta-corrente entre o Fisco e os contribuintes", "pagina": 3},
+      {"medida": "Reforçar o Banco de Fomento e criar programas para grandes projetos industriais e fusões de empresas", "pagina": 3}
+    ],
+    "Pensões e reforma": [
+      {"medida": "Reforma global da proteção social com um sistema único e universal para trabalhadores públicos e privados", "pagina": 110},
+      {"medida": "Idade de reforma mais flexível, com incentivos ao trabalho a tempo parcial depois da idade legal", "pagina": 111},
+      {"medida": "Pagar pensões e subsídios mais depressa", "pagina": 111},
+      {"medida": "Nova prestação social para trabalhadores pobres", "pagina": 111},
+      {"medida": "Recuperar o tempo de serviço dos professores para a aposentação e despenalizar as reformas antecipadas", "pagina": 4}
+    ],
+    "Segurança": [
+      {"medida": "Reverter a extinção do SEF e reclassificá-lo como força de segurança", "pagina": 154},
+      {"medida": "Rejuvenescer a PSP e a GNR, tornando a profissão mais atrativa (salários de entrada)", "pagina": 155},
+      {"medida": "Cumprir a programação plurianual de investimento em instalações, viaturas e equipamentos policiais", "pagina": 154},
+      {"medida": "Serviços administrativos partilhados entre as forças de segurança, para pôr os agentes no terreno", "pagina": 153},
+      {"medida": "Progressões baseadas no mérito e dignificação do estatuto de agente de autoridade", "pagina": 155}
+    ],
+    "Imigração": [
+      {"medida": "Reforçar os programas locais de integração de imigrantes, com recursos para os municípios", "pagina": 45},
+      {"medida": "Acordos de cooperação com os países de origem, em especial os lusófonos", "pagina": 45},
+      {"medida": "Ensino de português e apoio ao empreendedorismo e autoemprego de imigrantes", "pagina": 45},
+      {"medida": "Combater a discriminação racial e fazer campanhas sobre o contributo dos imigrantes", "pagina": 45},
+      {"medida": "Manter o SEF como polícia de fronteiras (ver Segurança)", "pagina": 154}
+    ],
+    "Educação": [
+      {"medida": "Creche e jardim de infância universais e tendencialmente gratuitos dos 6 meses aos 5 anos (redes pública, social e privada)", "pagina": 4},
+      {"medida": "Provas nacionais no fim de cada ciclo: aferição no 4.º ano, provas finais no 6.º e 9.º, exames no 11.º e 12.º", "pagina": 4},
+      {"medida": "Turmas e número de alunos por turma decididos pelas escolas; fim progressivo das turmas mistas", "pagina": 4},
+      {"medida": "Academias regionais para formar diretores de escolas", "pagina": 4},
+      {"medida": "Reforma do ensino profissional, com mais aprendizagem em contexto de trabalho", "pagina": 4}
+    ],
+    "Saúde": [
+      {"medida": "Médico de família para cada português", "pagina": 5},
+      {"medida": "Rever a Lei de Bases da Saúde, com novo modelo de organização e financiamento", "pagina": 5},
+      {"medida": "Alargar o sistema de gestão de listas de espera (SIGIC) às consultas e exames", "pagina": 5},
+      {"medida": "Políticas de saúde mental, saúde oral e cuidados em fim de vida no SNS", "pagina": 5},
+      {"medida": "Reforçar cuidados continuados e paliativos e apoiar cuidadores informais", "pagina": 5}
+    ]
+  }
+}
